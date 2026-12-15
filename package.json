@@ -1,0 +1,31 @@
+{
+  "name": "pr-sentinel",
+  "version": "1.0.0",
+  "description": "pr-sentinel stands watch over your repository so your team doesn't have to sweat the small stuff. From catching subtle regressions and security risks to enforcing code quality gates, it turns noisy pull request threads into fast, confident merges.",
+  "main": "index.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/TdDebugger/pr-sentinel.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/TdDebugger/pr-sentinel/issues"
+  },
+  "homepage": "https://github.com/TdDebugger/pr-sentinel#readme",
+  "dependencies": {
+    "@actions/core": "^3.0.1",
+    "@actions/github": "^9.1.1",
+    "@google/genai": "^3.9.0"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "typescript": "^7.0.2"
+  }
+}
